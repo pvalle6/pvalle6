@@ -1,6 +1,6 @@
 Hi there, I'm Peter! 👋
 
-I’m a Senior Chemical Engineering student at LSU with a research background in Data Science and Computational Biology. My academic journey has allowed me to explore diverse fields and develop technical skills that I apply in innovative projects.
+I’m a Chemical Engineering Graduate from Louisiana State University with a research background in Data Science, Computational Biology, and Controls Engineering. 
 
 🌟 About Me
 
